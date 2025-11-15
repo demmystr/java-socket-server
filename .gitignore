@@ -1,0 +1,33 @@
+# Maven target directory
+/target/
+
+# Build output
+*.class
+
+# Logs
+*.log
+
+# IDE settings
+.idea/
+.vscode/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.swp
+*.swo
+*~
+
+# Java crash logs
+hs_err_pid*
+replay_pid*
+
+# Maven wrapper (optional)
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Environment files
+.env
